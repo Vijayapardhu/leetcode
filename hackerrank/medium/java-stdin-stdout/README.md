@@ -37,7 +37,7 @@ To make the problem easier, a portion of the code is already provided in the edi
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-10T13:33:42.770Z  
+**Submitted:** 2026-12-10T13:34:38.191Z  
 
 ```java
 import java.util.Scanner;
