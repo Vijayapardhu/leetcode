@@ -53,7 +53,7 @@ Print `Weird` if the number is weird; otherwise, print `Not Weird`.
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-10T13:33:39.008Z  
+**Submitted:** 2026-12-10T13:34:36.770Z  
 
 ```java
 import java.util.Scanner;
