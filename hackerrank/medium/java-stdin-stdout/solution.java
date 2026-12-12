@@ -1,25 +1,18 @@
+
+import java.util.InputMismatchException;
+import java.util.NoSuchElementException;
 import java.util.Scanner;
 
 public class Solution {
-    public static void main(String[] args) {
-        // try-with-resources closes the scanner automatically
-        try (Scanner scanner = new Scanner(System.in)) {
-            if (!scanner.hasNextInt()) {  // guard against missing or non-integer input
-                System.err.println("Expected an integer input.");
-                return;
-            }
-            int n = scanner.nextInt();
-            System.out.println(isWeird(n) ? "Weird" : "Not Weird");
-        }
-    }
 
-    private static boolean isWeird(int n) {
-        // Odd numbers are always Weird
-        if (n % 2 != 0) {
-            return true;
-        }
-        // Even numbers in the range 6-20 are Weird
-        // (even 2-5 and even values above 20 are Not Weird)
-        return n >= 6 && n <= 20;
+    public static void main(String[] args) {
+        Scanner scan = new Scanner(System.in);
+            int i = scan.nextInt();
+            double d = scan.nextDouble();
+            scan.nextLine();
+            String s = scan.nextLine();
+            System.out.println("String: " + s);
+            System.out.println("Double: " + d);
+            System.out.println("Int: " + i);
     }
 }
