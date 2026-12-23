@@ -38,9 +38,9 @@ Explanation: Since the list has two middle nodes with values 3 and 4, we return 
 ## Solution
 
 **Language:** Python  
-**Runtime:** 0 ms  
-**Memory:** 19.1 MB  
-**Submitted:** 2026-12-23T04:27:29.739Z  
+**Runtime:** 0 ms (beats 100.00%)  
+**Memory:** 19.1 MB (beats 57.07%)  
+**Submitted:** 2026-12-23T04:27:37.117Z  
 
 ```py
 # Definition for singly-linked list.
@@ -52,12 +52,12 @@ class Solution:
     def middleNode(self, head: ListNode | None) -> ListNode | None:
         count=0
         temp=head
-        while temp!=head:
+        while temp!=None:
             temp=temp.next
             count+=1
         half=count//2
         temp=head
-        for i in rangee(half):
+        for i in range(half):
             temp=temp.next
         return temp
         
