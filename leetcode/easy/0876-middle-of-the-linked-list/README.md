@@ -38,9 +38,9 @@ Explanation: Since the list has two middle nodes with values 3 and 4, we return 
 ## Solution
 
 **Language:** Python  
-**Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 19.1 MB (beats 57.07%)  
-**Submitted:** 2026-12-23T04:27:37.117Z  
+**Runtime:** 0 ms  
+**Memory:** 18.8 MB  
+**Submitted:** 2026-12-23T04:36:26.505Z  
 
 ```py
 # Definition for singly-linked list.
@@ -50,17 +50,11 @@ Explanation: Since the list has two middle nodes with values 3 and 4, we return 
 #         self.next = next
 class Solution:
     def middleNode(self, head: ListNode | None) -> ListNode | None:
-        count=0
-        temp=head
-        while temp!=None:
-            temp=temp.next
-            count+=1
-        half=count//2
-        temp=head
-        for i in range(half):
-            temp=temp.next
-        return temp
-        
+      slow=fast=head
+      while fast!=None and fast.next!=None:
+        slow=slow.next
+        fast=fast.next.next
+    return slow
 ```
 
 ---
