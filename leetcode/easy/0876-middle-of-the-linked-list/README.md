@@ -38,9 +38,9 @@ Explanation: Since the list has two middle nodes with values 3 and 4, we return 
 ## Solution
 
 **Language:** Python  
-**Runtime:** 0 ms  
-**Memory:** 18.8 MB  
-**Submitted:** 2026-12-23T04:36:26.505Z  
+**Runtime:** 0 ms (beats 100.00%)  
+**Memory:** 19.2 MB (beats 22.48%)  
+**Submitted:** 2026-12-23T04:36:32.686Z  
 
 ```py
 # Definition for singly-linked list.
@@ -54,7 +54,8 @@ class Solution:
       while fast!=None and fast.next!=None:
         slow=slow.next
         fast=fast.next.next
-    return slow
+      return slow  
+
 ```
 
 ---
