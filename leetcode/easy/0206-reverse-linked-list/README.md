@@ -47,8 +47,8 @@ Output: []
 
 **Language:** Python  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 20.4 MB (beats 25.87%)  
-**Submitted:** 2026-12-24T04:43:46.911Z  
+**Memory:** 20.4 MB (beats 57.40%)  
+**Submitted:** 2026-12-24T04:46:59.567Z  
 
 ```py
 # Definition for singly-linked list.
@@ -58,14 +58,16 @@ Output: []
 #         self.next = next
 class Solution:
     def reverseList(self, head: ListNode | None) -> ListNode | None:
-        prev = None
-        temp = head  
-        while temp is not None:  
-            next_node = temp.next  
-            temp.next = prev  
-            prev = temp
-            temp = next_node
-        return prev  
+        temp = head
+        arr=[]
+        while temp!= None:
+            arr.append(temp.val)
+            temp=temp.next
+        temp=head
+        for i in range(len(arr) -1,-1,-1):
+            temp.val=arr[i]
+            temp=temp.next
+        return head
             
 ```
 
